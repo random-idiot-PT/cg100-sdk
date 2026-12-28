@@ -31,7 +31,7 @@ the calculator compiler itself (`tools/get-toolchain.sh`, about 55 MB).
 ## On the calculator
 
 USB cable, choose USB flash drive mode, copy the `.g3a` to the drive, eject. Then open it from
-the add-in menu (MPM, from Casio Unlocked: casio-unlocked.pages.dev).
+the add-in menu (MPM, from Casio Unlocked: casio.sayer.dev).
 
 Only `.g3a` files built with this SDK (or the CG100 gint fork) run on a CG100. Old fx-CG50 /
 Prizm `.g3a` files don't.
