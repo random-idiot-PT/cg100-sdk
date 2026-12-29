@@ -130,3 +130,6 @@ GitHub Codespaces opens it with everything installed (`.devcontainer/`), termina
 
 LGPL-3.0-or-later, except `lib/tlb/` (GPL-2.0, from CGDoom). Details in [NOTICE.md](NOTICE.md).
 Not affiliated with or endorsed by CASIO.
+
+tingus
+
